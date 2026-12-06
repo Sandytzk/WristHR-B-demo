@@ -131,8 +131,8 @@
   },
   {
     "path": "demo/index.html",
-    "bytes": 40861,
-    "sha256": "82893397a0dd1be35218b3821902abd2cb7fa811c7b930eaa1eaca2ecd2365ae"
+    "bytes": 40859,
+    "sha256": "b851e66ef1affb7592777a3c27311d45ce9314511738392b33c13e3c1d028e57"
   },
   {
     "path": "demo_app.py",
