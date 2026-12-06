@@ -1,0 +1,8 @@
+{
+  "input_csv_sha256": "28570f310014628bb7781c32ccad210f770a02c8e30ef38c91635b4c81b18b35",
+  "source_run": "runs/retrain_20261129",
+  "warning_threshold": 0.5,
+  "accuracy_tolerance_bpm": 10.0,
+  "aggregation": "all held-out windows pooled",
+  "windows": 64697
+}

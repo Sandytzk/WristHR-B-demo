@@ -2,6 +2,15 @@
 
 The cloud application uses the same interface, five saved models and test windows as the local demo. It runs inference from `runs/retrain_20261129`; it does not retrain models.
 
+## Live service
+
+- Demo: https://wristhr-b-demo.onrender.com
+- Dashboard: https://dashboard.render.com/web/srv-dcaeei0jo6nc73b3aar0
+- Source: https://github.com/Sandytzk/WristHR-B-demo (`main`, private)
+- Deployed commit: `3cb1c487224b14f0182785fd1b1a0b049753227c`
+
+The service uses the Free plan in Singapore. Pushes to the repository's `main` branch automatically deploy. Local file changes take effect online only after they are included in that repository.
+
 ## Render configuration
 
 - Runtime: Python 3.11 (selected by `.python-version`)

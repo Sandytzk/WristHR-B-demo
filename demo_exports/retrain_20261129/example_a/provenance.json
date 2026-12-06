@@ -1,0 +1,13 @@
+{
+  "input_csv_sha256": "28570f310014628bb7781c32ccad210f770a02c8e30ef38c91635b4c81b18b35",
+  "source_run": "runs/retrain_20261129",
+  "warning_threshold": 0.5,
+  "accuracy_tolerance_bpm": 10.0,
+  "subject": "S10",
+  "start_s": 9144.0,
+  "fold": 1,
+  "model_sha256": "b2a85a1cce8d69fb03cab940a383eb6b2d136c85690b39375a6d426aabb761bd",
+  "selection": "Preset examples were selected after testing to illustrate behavior; custom windows are user-selected.",
+  "motion_shown": true,
+  "ecg_shown": true
+}

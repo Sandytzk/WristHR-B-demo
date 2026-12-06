@@ -322,7 +322,7 @@ def make_handler(demo):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--run", type=Path, default=ROOT / "runs/fixed_threshold")
+    parser.add_argument("--run", type=Path, default=ROOT / "runs/retrain_20261129")
     parser.add_argument("--output", type=Path, default=ROOT / "demo_exports")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--host", default="127.0.0.1")

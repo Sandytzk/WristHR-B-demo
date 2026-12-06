@@ -23,7 +23,7 @@ Each row in `data/processed/windows.csv` is an eight-second window: 512 PPG samp
 | `acc_peak_fraction` | Fraction of motion-band power near the dominant motion peak |
 | `motion_overlap` | Proximity of the PPG peak to the motion peak or its second harmonic, weighted by motion peak concentration |
 
-`data/subjects/S1.npz` through `S15.npz` store `bvp`, `acc`, `hr_ref`, `start_s`, the participant ID, sampling rates, and acceleration unit. Use the participant and start time to recover the waveforms behind any feature-table row. `data/preview_S1.csv` shows the first eight seconds of S1 for inspection in a spreadsheet; acceleration appears on alternate rows because its sampling rate is half the PPG rate.
+`data/subjects/S1.npz` through `S15.npz` store `bvp`, `acc`, `hr_ref`, `start_s`, the participant ID, sampling rates, and acceleration unit. Use the participant and start time to recover the waveforms behind any feature-table row.
 
 ## Learning target and motion rules
 

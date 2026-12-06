@@ -1,0 +1,2 @@
+﻿subject,start_s,fold,ppg_hr_bpm,nn_reliability,nn_warn,acc_dynamic_rms_g,motion_overlap,motion_risk,fuzzy_risk,fuzzy_warn,reference_hr_bpm,absolute_error_bpm,accurate
+S10,9144.0,1,59.0625,0.8384738629351914,False,0.3212131770066456,0.6886711566600279,0.6886711566600279,0.6886711566600279,True,98.05300926731526,38.99050926731526,False

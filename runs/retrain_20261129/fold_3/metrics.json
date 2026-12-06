@@ -1,0 +1,110 @@
+{
+  "label": "abs(ppg_hr_bpm - reference_hr_bpm) <= tolerance_bpm",
+  "tolerance_bpm": 10.0,
+  "seed": 6145,
+  "features": [
+    "ppg_hr_bpm",
+    "ppg_peak_fraction",
+    "ppg_runner_up_ratio",
+    "ppg_band_fraction",
+    "ppg_spectral_entropy",
+    "ppg_periodicity",
+    "ppg_step_rms",
+    "ppg_largest_step",
+    "ppg_flat_fraction",
+    "ppg_half_amplitude_ratio"
+  ],
+  "training": {
+    "hidden_layer_sizes": [
+      12
+    ],
+    "activation": "tanh",
+    "solver": "adam",
+    "alpha": 0.0001,
+    "shuffle": true,
+    "batch_size": 200,
+    "learning_rate_init": 0.001,
+    "max_epochs": 200,
+    "patience": 15,
+    "min_delta": 0.001,
+    "monitor": "mean per-participant validation log loss"
+  },
+  "primary_baseline": "nn_fixed_half",
+  "proposed_method": "nn_plus_fuzzy",
+  "warning_threshold": 0.5,
+  "warning_comparison": "risk >= warning_threshold",
+  "fuzzy_warning_threshold": 0.5,
+  "policy_definitions": {
+    "always_display": "Retain every wrist HR estimate.",
+    "nn_fixed_half": "Warn when (1 - NN reliability) >= 0.5.",
+    "motion_fuzzy_only": "Warn when min(movement membership, PPG-motion rhythm overlap) >= 0.5.",
+    "nn_plus_fuzzy": "Warn when combined PPG reliability and ACC fuzzy risk >= 0.5."
+  },
+  "input_csv_sha256": "28570f310014628bb7781c32ccad210f770a02c8e30ef38c91635b4c81b18b35",
+  "numpy_version": "2.2.6",
+  "scikit_learn_version": "1.7.2",
+  "fold": 3,
+  "epochs_run": 52,
+  "best_epoch": 48,
+  "best_validation_loss": 0.2547752551912603,
+  "test_auroc_for_accurate_nn": 0.8978405967745557,
+  "policies": {
+    "always_display": {
+      "windows": 12563,
+      "accepted": 12563,
+      "coverage": 1.0,
+      "true_bad": 6306,
+      "bad_flagged": 0,
+      "bad_detection_rate": 0.0,
+      "bad_passed": 6306,
+      "true_accurate": 6257,
+      "accurate_flagged": 0,
+      "false_warning_rate": 0.0,
+      "mae_all_bpm": 16.49060700870104,
+      "mae_accepted_bpm": 16.49060700870104
+    },
+    "nn_fixed_half": {
+      "windows": 12563,
+      "accepted": 6921,
+      "coverage": 0.5509034466289899,
+      "true_bad": 6306,
+      "bad_flagged": 4786,
+      "bad_detection_rate": 0.7589597209007295,
+      "bad_passed": 1520,
+      "true_accurate": 6257,
+      "accurate_flagged": 856,
+      "false_warning_rate": 0.13680677641042033,
+      "mae_all_bpm": 16.49060700870104,
+      "mae_accepted_bpm": 7.276541002815075
+    },
+    "motion_fuzzy_only": {
+      "windows": 12563,
+      "accepted": 11732,
+      "coverage": 0.9338533789699912,
+      "true_bad": 6306,
+      "bad_flagged": 716,
+      "bad_detection_rate": 0.11354265778623533,
+      "bad_passed": 5590,
+      "true_accurate": 6257,
+      "accurate_flagged": 115,
+      "false_warning_rate": 0.018379415055138244,
+      "mae_all_bpm": 16.49060700870104,
+      "mae_accepted_bpm": 15.646393910916833
+    },
+    "nn_plus_fuzzy": {
+      "windows": 12563,
+      "accepted": 6495,
+      "coverage": 0.5169943484836425,
+      "true_bad": 6306,
+      "bad_flagged": 5110,
+      "bad_detection_rate": 0.8103393593403108,
+      "bad_passed": 1196,
+      "true_accurate": 6257,
+      "accurate_flagged": 958,
+      "false_warning_rate": 0.15310851845932555,
+      "mae_all_bpm": 16.49060700870104,
+      "mae_accepted_bpm": 6.28035965238961
+    }
+  },
+  "metrics_on": "Held-out test windows in this fold."
+}
