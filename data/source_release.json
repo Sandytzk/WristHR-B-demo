@@ -1,0 +1,104 @@
+{
+  "dataset": "PPG-DaLiA",
+  "uci_id": 495,
+  "doi": "10.24432/C53890",
+  "authors": [
+    "Attila Reiss",
+    "Ina Indlekofer",
+    "Philip Schmidt"
+  ],
+  "publication": "Reiss, Indlekofer, Schmidt & Van Laerhoven (2019). Deep PPG: Large-Scale Heart Rate Estimation with Convolutional Neural Networks. Sensors 19(14), 3079. https://doi.org/10.3390/s19143079",
+  "homepage": "https://archive.ics.uci.edu/dataset/495/ppg+dalia",
+  "release_license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files": {
+    "ppg_dalia.zip": {
+      "download_url": "https://archive.ics.uci.edu/static/public/495/ppg%2Bdalia.zip",
+      "bytes": 2865111320,
+      "sha256": "5772387956e34e2e2dc4c2ddbeb98cb70569d5112fa4c13ee98a17680b84a1f3"
+    },
+    "data.zip": {
+      "bytes": 2864337783,
+      "sha256": "fcda4d13f6475e88a24f1ef9658627dc98e04dd5c5dd790cd2b0a1a22e31913b"
+    }
+  },
+  "synchronization": "Authors' synchronized / drift-corrected SX.pkl. Index i denotes [2i, 2i+8) seconds from the start. BVP 64 Hz, 3-axis ACC 32 Hz; the published label is mean instantaneous HR from manually checked ECG R peaks.",
+  "preparation": "BVP values retained. Wrist ACC retained on three axes, converted to g if original units are 1/64 g. ECG-derived HR labels and their common window starts retained. Raw chest recordings, activity/demographics and non-wrist signals are not redistributed in the compact NPZ files.",
+  "official_pkl_members": {
+    "S10": {
+      "filename": "PPG_FieldStudy/S10/S10.pkl",
+      "size_bytes": 1668779257,
+      "crc32": "57f5361a"
+    },
+    "S11": {
+      "filename": "PPG_FieldStudy/S11/S11.pkl",
+      "size_bytes": 1418155321,
+      "crc32": "374f2c66"
+    },
+    "S12": {
+      "filename": "PPG_FieldStudy/S12/S12.pkl",
+      "size_bytes": 1235620519,
+      "crc32": "0925ddf9"
+    },
+    "S13": {
+      "filename": "PPG_FieldStudy/S13/S13.pkl",
+      "size_bytes": 1422151676,
+      "crc32": "2448a9a5"
+    },
+    "S14": {
+      "filename": "PPG_FieldStudy/S14/S14.pkl",
+      "size_bytes": 1399178026,
+      "crc32": "4da2db49"
+    },
+    "S15": {
+      "filename": "PPG_FieldStudy/S15/S15.pkl",
+      "size_bytes": 1242403295,
+      "crc32": "04d73e9b"
+    },
+    "S1": {
+      "filename": "PPG_FieldStudy/S1/S1.pkl",
+      "size_bytes": 1454035828,
+      "crc32": "84ec91b6"
+    },
+    "S2": {
+      "filename": "PPG_FieldStudy/S2/S2.pkl",
+      "size_bytes": 1276598361,
+      "crc32": "f9209684"
+    },
+    "S3": {
+      "filename": "PPG_FieldStudy/S3/S3.pkl",
+      "size_bytes": 1365790643,
+      "crc32": "dd613777"
+    },
+    "S4": {
+      "filename": "PPG_FieldStudy/S4/S4.pkl",
+      "size_bytes": 1435645404,
+      "crc32": "50da613b"
+    },
+    "S5": {
+      "filename": "PPG_FieldStudy/S5/S5.pkl",
+      "size_bytes": 1459596295,
+      "crc32": "8b2d31dc"
+    },
+    "S6": {
+      "filename": "PPG_FieldStudy/S6/S6.pkl",
+      "size_bytes": 825860436,
+      "crc32": "e23a706b"
+    },
+    "S7": {
+      "filename": "PPG_FieldStudy/S7/S7.pkl",
+      "size_bytes": 1465092431,
+      "crc32": "03f81aad"
+    },
+    "S8": {
+      "filename": "PPG_FieldStudy/S8/S8.pkl",
+      "size_bytes": 1263659052,
+      "crc32": "d1d7d588"
+    },
+    "S9": {
+      "filename": "PPG_FieldStudy/S9/S9.pkl",
+      "size_bytes": 1346572259,
+      "crc32": "2075e311"
+    }
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "label": "abs(ppg_hr_bpm - reference_hr_bpm) <= tolerance_bpm",
+  "tolerance_bpm": 10.0,
+  "seed": 6145,
+  "features": [
+    "ppg_hr_bpm",
+    "ppg_peak_fraction",
+    "ppg_runner_up_ratio",
+    "ppg_band_fraction",
+    "ppg_spectral_entropy",
+    "ppg_periodicity",
+    "ppg_step_rms",
+    "ppg_largest_step",
+    "ppg_flat_fraction",
+    "ppg_half_amplitude_ratio"
+  ],
+  "training": {
+    "hidden_layer_sizes": [
+      12
+    ],
+    "activation": "tanh",
+    "solver": "adam",
+    "alpha": 0.0001,
+    "shuffle": true,
+    "batch_size": 200,
+    "learning_rate_init": 0.001,
+    "max_epochs": 200,
+    "patience": 15,
+    "min_delta": 0.001,
+    "monitor": "mean per-participant validation log loss"
+  },
+  "primary_baseline": "nn_fixed_half",
+  "proposed_method": "nn_plus_fuzzy",
+  "warning_threshold": 0.5,
+  "warning_comparison": "risk >= warning_threshold",
+  "fuzzy_warning_threshold": 0.5,
+  "policy_definitions": {
+    "always_display": "Retain every wrist HR estimate.",
+    "nn_fixed_half": "Warn when (1 - NN reliability) >= 0.5.",
+    "motion_fuzzy_only": "Warn when min(movement membership, PPG-motion rhythm overlap) >= 0.5.",
+    "nn_plus_fuzzy": "Warn when combined PPG reliability and ACC fuzzy risk >= 0.5."
+  },
+  "input_csv_sha256": "28570f310014628bb7781c32ccad210f770a02c8e30ef38c91635b4c81b18b35",
+  "numpy_version": "2.2.6",
+  "scikit_learn_version": "1.7.2",
+  "subjects": 15,
+  "windows": 64697,
+  "folds": [
+    {
+      "fold": 1,
+      "epochs_run": 27,
+      "best_epoch": 12,
+      "best_validation_loss": 0.19137639697384334,
+      "test_auroc_for_accurate_nn": 0.9522315076555092,
+      "policies": {
+        "always_display": {
+          "windows": 14266,
+          "accepted": 14266,
+          "coverage": 1.0,
+          "true_bad": 5264,
+          "bad_flagged": 0,
+          "bad_detection_rate": 0.0,
+          "bad_passed": 5264,
+          "true_accurate": 9002,
+          "accurate_flagged": 0,
+          "false_warning_rate": 0.0,
+          "mae_all_bpm": 15.384176638216271,
+          "mae_accepted_bpm": 15.384176638216271
+        },
+        "nn_fixed_half": {
+          "windows": 14266,
+          "accepted": 9577,
+          "coverage": 0.6713164166549839,
+          "true_bad": 5264,
+          "bad_flagged": 4101,
+          "bad_detection_rate": 0.7790653495440729,
+          "bad_passed": 1163,
+          "true_accurate": 9002,
+          "accurate_flagged": 588,
+          "false_warning_rate": 0.06531881804043546,
+          "mae_all_bpm": 15.384176638216271,
+          "mae_accepted_bpm": 5.699949940589098
+        },
+        "motion_fuzzy_only": {
+          "windows": 14266,
+          "accepted": 13234,
+          "coverage": 0.9276601710360297,
+          "true_bad": 5264,
+          "bad_flagged": 866,
+          "bad_detection_rate": 0.16451367781155016,
+          "bad_passed": 4398,
+          "true_accurate": 9002,
+          "accurate_flagged": 166,
+          "false_warning_rate": 0.018440346589646744,
+          "mae_all_bpm": 15.384176638216271,
+          "mae_accepted_bpm": 13.623381411912519
+        },
+        "nn_plus_fuzzy": {
+          "windows": 14266,
+          "accepted": 9212,
+          "coverage": 0.6457311089303238,
+          "true_bad": 5264,
+          "bad_flagged": 4311,
+          "bad_detection_rate": 0.8189589665653495,
+          "bad_passed": 953,
+          "true_accurate": 9002,
+          "accurate_flagged": 743,
+          "false_warning_rate": 0.08253721395245502,
+          "mae_all_bpm": 15.384176638216271,
+          "mae_accepted_bpm": 4.819075397294604
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "epochs_run": 78,
+      "best_epoch": 63,
+      "best_validation_loss": 0.40166693184554597,
+      "test_auroc_for_accurate_nn": 0.9742529470864032,
+      "policies": {
+        "always_display": {
+          "windows": 11465,
+          "accepted": 11465,
+          "coverage": 1.0,
+          "true_bad": 4000,
+          "bad_flagged": 0,
+          "bad_detection_rate": 0.0,
+          "bad_passed": 4000,
+          "true_accurate": 7465,
+          "accurate_flagged": 0,
+          "false_warning_rate": 0.0,
+          "mae_all_bpm": 17.672814400664983,
+          "mae_accepted_bpm": 17.672814400664983
+        },
+        "nn_fixed_half": {
+          "windows": 11465,
+          "accepted": 7744,
+          "coverage": 0.6754470126471871,
+          "true_bad": 4000,
+          "bad_flagged": 3488,
+          "bad_detection_rate": 0.872,
+          "bad_passed": 512,
+          "true_accurate": 7465,
+          "accurate_flagged": 233,
+          "false_warning_rate": 0.031212324179504352,
+          "mae_all_bpm": 17.672814400664983,
+          "mae_accepted_bpm": 3.822917998035587
+        },
+        "motion_fuzzy_only": {
+          "windows": 11465,
+          "accepted": 10507,
+          "coverage": 0.916441343218491,
+          "true_bad": 4000,
+          "bad_flagged": 705,
+          "bad_detection_rate": 0.17625,
+          "bad_passed": 3295,
+          "true_accurate": 7465,
+          "accurate_flagged": 253,
+          "false_warning_rate": 0.03389149363697254,
+          "mae_all_bpm": 17.672814400664983,
+          "mae_accepted_bpm": 16.08124104579953
+        },
+        "nn_plus_fuzzy": {
+          "windows": 11465,
+          "accepted": 7498,
+          "coverage": 0.6539904055822067,
+          "true_bad": 4000,
+          "bad_flagged": 3518,
+          "bad_detection_rate": 0.8795,
+          "bad_passed": 482,
+          "true_accurate": 7465,
+          "accurate_flagged": 449,
+          "false_warning_rate": 0.06014735432016075,
+          "mae_all_bpm": 17.672814400664983,
+          "mae_accepted_bpm": 3.7445984978913844
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "epochs_run": 52,
+      "best_epoch": 48,
+      "best_validation_loss": 0.2547752551912603,
+      "test_auroc_for_accurate_nn": 0.8978405967745557,
+      "policies": {
+        "always_display": {
+          "windows": 12563,
+          "accepted": 12563,
+          "coverage": 1.0,
+          "true_bad": 6306,
+          "bad_flagged": 0,
+          "bad_detection_rate": 0.0,
+          "bad_passed": 6306,
+          "true_accurate": 6257,
+          "accurate_flagged": 0,
+          "false_warning_rate": 0.0,
+          "mae_all_bpm": 16.49060700870104,
+          "mae_accepted_bpm": 16.49060700870104
+        },
+        "nn_fixed_half": {
+          "windows": 12563,
+          "accepted": 6921,
+          "coverage": 0.5509034466289899,
+          "true_bad": 6306,
+          "bad_flagged": 4786,
+          "bad_detection_rate": 0.7589597209007295,
+          "bad_passed": 1520,
+          "true_accurate": 6257,
+          "accurate_flagged": 856,
+          "false_warning_rate": 0.13680677641042033,
+          "mae_all_bpm": 16.49060700870104,
+          "mae_accepted_bpm": 7.276541002815075
+        },
+        "motion_fuzzy_only": {
+          "windows": 12563,
+          "accepted": 11732,
+          "coverage": 0.9338533789699912,
+          "true_bad": 6306,
+          "bad_flagged": 716,
+          "bad_detection_rate": 0.11354265778623533,
+          "bad_passed": 5590,
+          "true_accurate": 6257,
+          "accurate_flagged": 115,
+          "false_warning_rate": 0.018379415055138244,
+          "mae_all_bpm": 16.49060700870104,
+          "mae_accepted_bpm": 15.646393910916833
+        },
+        "nn_plus_fuzzy": {
+          "windows": 12563,
+          "accepted": 6495,
+          "coverage": 0.5169943484836425,
+          "true_bad": 6306,
+          "bad_flagged": 5110,
+          "bad_detection_rate": 0.8103393593403108,
+          "bad_passed": 1196,
+          "true_accurate": 6257,
+          "accurate_flagged": 958,
+          "false_warning_rate": 0.15310851845932555,
+          "mae_all_bpm": 16.49060700870104,
+          "mae_accepted_bpm": 6.28035965238961
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "epochs_run": 44,
+      "best_epoch": 29,
+      "best_validation_loss": 0.29916499150883563,
+      "test_auroc_for_accurate_nn": 0.9582636716985578,
+      "policies": {
+        "always_display": {
+          "windows": 13269,
+          "accepted": 13269,
+          "coverage": 1.0,
+          "true_bad": 6094,
+          "bad_flagged": 0,
+          "bad_detection_rate": 0.0,
+          "bad_passed": 6094,
+          "true_accurate": 7175,
+          "accurate_flagged": 0,
+          "false_warning_rate": 0.0,
+          "mae_all_bpm": 27.452930391050685,
+          "mae_accepted_bpm": 27.452930391050685
+        },
+        "nn_fixed_half": {
+          "windows": 13269,
+          "accepted": 7826,
+          "coverage": 0.5897957645640214,
+          "true_bad": 6094,
+          "bad_flagged": 5015,
+          "bad_detection_rate": 0.8229405973088284,
+          "bad_passed": 1079,
+          "true_accurate": 7175,
+          "accurate_flagged": 428,
+          "false_warning_rate": 0.059651567944250874,
+          "mae_all_bpm": 27.452930391050685,
+          "mae_accepted_bpm": 6.491353161571165
+        },
+        "motion_fuzzy_only": {
+          "windows": 13269,
+          "accepted": 12202,
+          "coverage": 0.9195870073102721,
+          "true_bad": 6094,
+          "bad_flagged": 979,
+          "bad_detection_rate": 0.16064981949458484,
+          "bad_passed": 5115,
+          "true_accurate": 7175,
+          "accurate_flagged": 88,
+          "false_warning_rate": 0.012264808362369338,
+          "mae_all_bpm": 27.452930391050685,
+          "mae_accepted_bpm": 25.663975767764004
+        },
+        "nn_plus_fuzzy": {
+          "windows": 13269,
+          "accepted": 7448,
+          "coverage": 0.5613083126083352,
+          "true_bad": 6094,
+          "bad_flagged": 5315,
+          "bad_detection_rate": 0.8721693468985888,
+          "bad_passed": 779,
+          "true_accurate": 7175,
+          "accurate_flagged": 506,
+          "false_warning_rate": 0.0705226480836237,
+          "mae_all_bpm": 27.452930391050685,
+          "mae_accepted_bpm": 5.43680643558296
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "epochs_run": 76,
+      "best_epoch": 71,
+      "best_validation_loss": 0.2509151266973966,
+      "test_auroc_for_accurate_nn": 0.9283781102244422,
+      "policies": {
+        "always_display": {
+          "windows": 13134,
+          "accepted": 13134,
+          "coverage": 1.0,
+          "true_bad": 4001,
+          "bad_flagged": 0,
+          "bad_detection_rate": 0.0,
+          "bad_passed": 4001,
+          "true_accurate": 9133,
+          "accurate_flagged": 0,
+          "false_warning_rate": 0.0,
+          "mae_all_bpm": 11.609220046595537,
+          "mae_accepted_bpm": 11.609220046595537
+        },
+        "nn_fixed_half": {
+          "windows": 13134,
+          "accepted": 9363,
+          "coverage": 0.7128825947921426,
+          "true_bad": 4001,
+          "bad_flagged": 3044,
+          "bad_detection_rate": 0.7608097975506124,
+          "bad_passed": 957,
+          "true_accurate": 9133,
+          "accurate_flagged": 727,
+          "false_warning_rate": 0.07960144530822293,
+          "mae_all_bpm": 11.609220046595537,
+          "mae_accepted_bpm": 4.3783013678540135
+        },
+        "motion_fuzzy_only": {
+          "windows": 13134,
+          "accepted": 12165,
+          "coverage": 0.9262220191868433,
+          "true_bad": 4001,
+          "bad_flagged": 678,
+          "bad_detection_rate": 0.16945763559110222,
+          "bad_passed": 3323,
+          "true_accurate": 9133,
+          "accurate_flagged": 291,
+          "false_warning_rate": 0.03186247673272747,
+          "mae_all_bpm": 11.609220046595537,
+          "mae_accepted_bpm": 10.952376066653498
+        },
+        "nn_plus_fuzzy": {
+          "windows": 13134,
+          "accepted": 8727,
+          "coverage": 0.6644586569209685,
+          "true_bad": 4001,
+          "bad_flagged": 3410,
+          "bad_detection_rate": 0.8522869282679331,
+          "bad_passed": 591,
+          "true_accurate": 9133,
+          "accurate_flagged": 997,
+          "false_warning_rate": 0.10916456804992883,
+          "mae_all_bpm": 11.609220046595537,
+          "mae_accepted_bpm": 3.6309340945569404
+        }
+      }
+    }
+  ],
+  "fold_mean": {
+    "test_auroc_for_accurate_nn": 0.9421933666878937,
+    "policies": {
+      "always_display": {
+        "bad_detection_rate": 0.0,
+        "false_warning_rate": 0.0,
+        "coverage": 1.0,
+        "mae_accepted_bpm": 17.721949697045705,
+        "mae_all_bpm": 17.721949697045705
+      },
+      "nn_fixed_half": {
+        "bad_detection_rate": 0.7987550930608485,
+        "false_warning_rate": 0.07451818637656679,
+        "coverage": 0.6400690470574649,
+        "mae_accepted_bpm": 5.533812694172989,
+        "mae_all_bpm": 17.721949697045705
+      },
+      "motion_fuzzy_only": {
+        "bad_detection_rate": 0.1568827581366945,
+        "false_warning_rate": 0.02296770807537087,
+        "coverage": 0.9247527839443255,
+        "mae_accepted_bpm": 16.39347364060928,
+        "mae_all_bpm": 17.721949697045705
+      },
+      "nn_plus_fuzzy": {
+        "bad_detection_rate": 0.8466509202144366,
+        "false_warning_rate": 0.09509606057309876,
+        "coverage": 0.6084965665050953,
+        "mae_accepted_bpm": 4.7823548155430995,
+        "mae_all_bpm": 17.721949697045705
+      }
+    }
+  },
+  "pooled_out_of_fold": {
+    "test_auroc_for_accurate_nn": 0.9450152156770109,
+    "policies": {
+      "always_display": {
+        "windows": 64697,
+        "accepted": 64697,
+        "coverage": 1.0,
+        "true_bad": 25665,
+        "bad_flagged": 0,
+        "bad_detection_rate": 0.0,
+        "bad_passed": 25665,
+        "true_accurate": 39032,
+        "accurate_flagged": 0,
+        "false_warning_rate": 0.0,
+        "mae_all_bpm": 17.713486039933315,
+        "mae_accepted_bpm": 17.713486039933315
+      },
+      "nn_fixed_half": {
+        "windows": 64697,
+        "accepted": 41431,
+        "coverage": 0.6403851801474566,
+        "true_bad": 25665,
+        "bad_flagged": 20434,
+        "bad_detection_rate": 0.7961815702318332,
+        "bad_passed": 5231,
+        "true_accurate": 39032,
+        "accurate_flagged": 2832,
+        "false_warning_rate": 0.07255585160893625,
+        "mae_all_bpm": 17.713486039933315,
+        "mae_accepted_bpm": 5.46328602708034
+      },
+      "motion_fuzzy_only": {
+        "windows": 64697,
+        "accepted": 59840,
+        "coverage": 0.9249269672473222,
+        "true_bad": 25665,
+        "bad_flagged": 3944,
+        "bad_detection_rate": 0.1536723163841808,
+        "bad_passed": 21721,
+        "true_accurate": 39032,
+        "accurate_flagged": 913,
+        "false_warning_rate": 0.0233910637425702,
+        "mae_all_bpm": 17.713486039933315,
+        "mae_accepted_bpm": 16.363776901828853
+      },
+      "nn_plus_fuzzy": {
+        "windows": 64697,
+        "accepted": 39380,
+        "coverage": 0.6086835556517304,
+        "true_bad": 25665,
+        "bad_flagged": 21664,
+        "bad_detection_rate": 0.8441067601792324,
+        "bad_passed": 4001,
+        "true_accurate": 39032,
+        "accurate_flagged": 3653,
+        "false_warning_rate": 0.09358987497438,
+        "mae_all_bpm": 17.713486039933315,
+        "mae_accepted_bpm": 4.709033880516971
+      }
+    }
+  },
+  "aggregation": "fold_mean weights each fold equally, omitting undefined values; pooled_out_of_fold weights each test window equally."
+}

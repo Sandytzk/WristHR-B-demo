@@ -1,0 +1,152 @@
+{
+  "dataset": "PPG-DaLiA",
+  "source_doi": "10.24432/C53890",
+  "window_s": 8,
+  "hop_s": 2,
+  "ppg_hz": 64,
+  "acc_hz": 32,
+  "acc_unit": "g",
+  "input_subjects": 15,
+  "ready_windows": 64697,
+  "columns": [
+    "subject",
+    "start_s",
+    "reference_hr_bpm",
+    "ppg_hr_bpm",
+    "ppg_peak_fraction",
+    "ppg_runner_up_ratio",
+    "ppg_band_fraction",
+    "ppg_spectral_entropy",
+    "ppg_periodicity",
+    "ppg_step_rms",
+    "ppg_largest_step",
+    "ppg_flat_fraction",
+    "ppg_half_amplitude_ratio",
+    "acc_dynamic_rms_g",
+    "acc_peak_bpm",
+    "acc_peak_fraction",
+    "motion_overlap"
+  ],
+  "subjects": [
+    {
+      "subject": "S1",
+      "aligned_reference_windows": 4603,
+      "bvp_samples": 589568,
+      "acc_samples": 294784,
+      "usable_windows": 4603,
+      "excluded": {}
+    },
+    {
+      "subject": "S2",
+      "aligned_reference_windows": 4099,
+      "bvp_samples": 525120,
+      "acc_samples": 262560,
+      "usable_windows": 4099,
+      "excluded": {}
+    },
+    {
+      "subject": "S3",
+      "aligned_reference_windows": 4367,
+      "bvp_samples": 559424,
+      "acc_samples": 279712,
+      "usable_windows": 4367,
+      "excluded": {}
+    },
+    {
+      "subject": "S4",
+      "aligned_reference_windows": 4572,
+      "bvp_samples": 585600,
+      "acc_samples": 292800,
+      "usable_windows": 4572,
+      "excluded": {}
+    },
+    {
+      "subject": "S5",
+      "aligned_reference_windows": 4649,
+      "bvp_samples": 595520,
+      "acc_samples": 297760,
+      "usable_windows": 4649,
+      "excluded": {}
+    },
+    {
+      "subject": "S6",
+      "aligned_reference_windows": 2622,
+      "bvp_samples": 336000,
+      "acc_samples": 168000,
+      "usable_windows": 2622,
+      "excluded": {}
+    },
+    {
+      "subject": "S7",
+      "aligned_reference_windows": 4668,
+      "bvp_samples": 597952,
+      "acc_samples": 298976,
+      "usable_windows": 4668,
+      "excluded": {}
+    },
+    {
+      "subject": "S8",
+      "aligned_reference_windows": 4037,
+      "bvp_samples": 517120,
+      "acc_samples": 258560,
+      "usable_windows": 4037,
+      "excluded": {}
+    },
+    {
+      "subject": "S9",
+      "aligned_reference_windows": 4277,
+      "bvp_samples": 547840,
+      "acc_samples": 273920,
+      "usable_windows": 4277,
+      "excluded": {}
+    },
+    {
+      "subject": "S10",
+      "aligned_reference_windows": 5321,
+      "bvp_samples": 681472,
+      "acc_samples": 340736,
+      "usable_windows": 5321,
+      "excluded": {}
+    },
+    {
+      "subject": "S11",
+      "aligned_reference_windows": 4521,
+      "bvp_samples": 579072,
+      "acc_samples": 289536,
+      "usable_windows": 4521,
+      "excluded": {}
+    },
+    {
+      "subject": "S12",
+      "aligned_reference_windows": 3954,
+      "bvp_samples": 506496,
+      "acc_samples": 253248,
+      "usable_windows": 3954,
+      "excluded": {}
+    },
+    {
+      "subject": "S13",
+      "aligned_reference_windows": 4565,
+      "bvp_samples": 584704,
+      "acc_samples": 292352,
+      "usable_windows": 4565,
+      "excluded": {}
+    },
+    {
+      "subject": "S14",
+      "aligned_reference_windows": 4476,
+      "bvp_samples": 573312,
+      "acc_samples": 286656,
+      "usable_windows": 4476,
+      "excluded": {}
+    },
+    {
+      "subject": "S15",
+      "aligned_reference_windows": 3966,
+      "bvp_samples": 508096,
+      "acc_samples": 254048,
+      "usable_windows": 3966,
+      "excluded": {}
+    }
+  ]
+}

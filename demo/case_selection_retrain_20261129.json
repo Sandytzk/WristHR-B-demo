@@ -1,0 +1,126 @@
+{
+  "run": "/Users/tzk/Downloads/6145project/WristHR_B/runs/retrain_20261129",
+  "fold": 1,
+  "model_sha256": "b2a85a1cce8d69fb03cab940a383eb6b2d136c85690b39375a6d426aabb761bd",
+  "test_predictions_sha256": "5a116d6719e8622b3ebe1e80d72cd1c20a0ad6d1ac745b59903356d068fb13db",
+  "selection": "Post-hoc illustrative selection using held-out outcomes; not a random performance sample. Overall scores use every held-out test window.",
+  "criteria": {
+    "A": "NN allows, combined warns, 20 <= absolute error <= 40 bpm, NN reliability >0.65, combined risk >0.6; exclude previous S7/1130 example.",
+    "B": "Both methods allow, 1 <= absolute error <=5 bpm, NN reliability >0.65, dynamic ACC RMS >0.15g; exclude previous S7/1176 example.",
+    "pair": "Same participant; separation 16\u2013900s; RMS difference <=0.12g; rank by number of matching \u00b12/\u00b14s neighbor decisions, then smallest RMS difference, then smaller time gap."
+  },
+  "candidate_counts": {
+    "rows": 14266,
+    "A": 24,
+    "B": 2157,
+    "pairs": 1098
+  },
+  "selected": [
+    {
+      "id": "example_a",
+      "fold": 1.0,
+      "subject": "S10",
+      "start_s": 9144.0,
+      "ppg_hr_bpm": 59.0625,
+      "reference_hr_bpm": 98.05300926731526,
+      "absolute_error_bpm": 38.99050926731526,
+      "reference_accurate": 0.0,
+      "nn_reliability": 0.8384738629351917,
+      "nn_fixed_half_warn": 0.0,
+      "motion_fuzzy_risk": 0.6886711566600279,
+      "motion_fuzzy_warn": 1.0,
+      "fuzzy_risk": 0.6886711566600279,
+      "fuzzy_warn": 1.0,
+      "acc_dynamic_rms_g": 0.3212131770066456,
+      "motion_overlap": 0.6886711566600279,
+      "acc_peak_bpm": 57.1875,
+      "neighbors": [
+        {
+          "start_s": 9140.0,
+          "absolute_error_bpm": 45.26250509585783,
+          "nn_reliability": 0.6850875522928811,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.7283756887922498,
+          "fuzzy_warn": 1.0
+        },
+        {
+          "start_s": 9142.0,
+          "absolute_error_bpm": 41.64321707514469,
+          "nn_reliability": 0.8435816484127183,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.7436413408119276,
+          "fuzzy_warn": 1.0
+        },
+        {
+          "start_s": 9146.0,
+          "absolute_error_bpm": 39.620909291931014,
+          "nn_reliability": 0.700491939864577,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.7686490585183708,
+          "fuzzy_warn": 1.0
+        },
+        {
+          "start_s": 9148.0,
+          "absolute_error_bpm": 39.04394518153924,
+          "nn_reliability": 0.6427329577021945,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.7713714907426157,
+          "fuzzy_warn": 1.0
+        }
+      ]
+    },
+    {
+      "id": "example_b",
+      "fold": 1.0,
+      "subject": "S10",
+      "start_s": 8552.0,
+      "ppg_hr_bpm": 86.25,
+      "reference_hr_bpm": 87.4334956716937,
+      "absolute_error_bpm": 1.1834956716937057,
+      "reference_accurate": 1.0,
+      "nn_reliability": 0.9290441606682036,
+      "nn_fixed_half_warn": 0.0,
+      "motion_fuzzy_risk": 0.0,
+      "motion_fuzzy_warn": 0.0,
+      "fuzzy_risk": 0.07095583933179639,
+      "fuzzy_warn": 0.0,
+      "acc_dynamic_rms_g": 0.3201896036292301,
+      "motion_overlap": 0.0,
+      "acc_peak_bpm": 103.125,
+      "neighbors": [
+        {
+          "start_s": 8548.0,
+          "absolute_error_bpm": 4.194489458980314,
+          "nn_reliability": 0.663090137443985,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.33690986255601496,
+          "fuzzy_warn": 0.0
+        },
+        {
+          "start_s": 8550.0,
+          "absolute_error_bpm": 2.24680518901053,
+          "nn_reliability": 0.8005620967512679,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.19943790324873212,
+          "fuzzy_warn": 0.0
+        },
+        {
+          "start_s": 8554.0,
+          "absolute_error_bpm": 2.8377111728062943,
+          "nn_reliability": 0.9452912959532725,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.05470870404672745,
+          "fuzzy_warn": 0.0
+        },
+        {
+          "start_s": 8556.0,
+          "absolute_error_bpm": 1.5776276990420541,
+          "nn_reliability": 0.838209375019088,
+          "nn_fixed_half_warn": 0.0,
+          "fuzzy_risk": 0.161790624980912,
+          "fuzzy_warn": 0.0
+        }
+      ]
+    }
+  ]
+}

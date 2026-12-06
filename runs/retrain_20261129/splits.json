@@ -1,0 +1,192 @@
+{
+  "fold_1": {
+    "train": {
+      "subjects": [
+        "S1",
+        "S11",
+        "S12",
+        "S13",
+        "S15",
+        "S2",
+        "S4",
+        "S5",
+        "S8"
+      ],
+      "windows": 38966,
+      "accurate": 22565,
+      "inaccurate": 16401
+    },
+    "validation": {
+      "subjects": [
+        "S14",
+        "S3",
+        "S6"
+      ],
+      "windows": 11465,
+      "accurate": 7465,
+      "inaccurate": 4000
+    },
+    "test": {
+      "subjects": [
+        "S10",
+        "S7",
+        "S9"
+      ],
+      "windows": 14266,
+      "accurate": 9002,
+      "inaccurate": 5264
+    }
+  },
+  "fold_2": {
+    "train": {
+      "subjects": [
+        "S1",
+        "S10",
+        "S11",
+        "S13",
+        "S15",
+        "S2",
+        "S5",
+        "S7",
+        "S9"
+      ],
+      "windows": 40669,
+      "accurate": 25310,
+      "inaccurate": 15359
+    },
+    "validation": {
+      "subjects": [
+        "S12",
+        "S4",
+        "S8"
+      ],
+      "windows": 12563,
+      "accurate": 6257,
+      "inaccurate": 6306
+    },
+    "test": {
+      "subjects": [
+        "S14",
+        "S3",
+        "S6"
+      ],
+      "windows": 11465,
+      "accurate": 7465,
+      "inaccurate": 4000
+    }
+  },
+  "fold_3": {
+    "train": {
+      "subjects": [
+        "S1",
+        "S10",
+        "S13",
+        "S14",
+        "S15",
+        "S3",
+        "S6",
+        "S7",
+        "S9"
+      ],
+      "windows": 38865,
+      "accurate": 25600,
+      "inaccurate": 13265
+    },
+    "validation": {
+      "subjects": [
+        "S11",
+        "S2",
+        "S5"
+      ],
+      "windows": 13269,
+      "accurate": 7175,
+      "inaccurate": 6094
+    },
+    "test": {
+      "subjects": [
+        "S12",
+        "S4",
+        "S8"
+      ],
+      "windows": 12563,
+      "accurate": 6257,
+      "inaccurate": 6306
+    }
+  },
+  "fold_4": {
+    "train": {
+      "subjects": [
+        "S10",
+        "S12",
+        "S14",
+        "S3",
+        "S4",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "windows": 38294,
+      "accurate": 22724,
+      "inaccurate": 15570
+    },
+    "validation": {
+      "subjects": [
+        "S1",
+        "S13",
+        "S15"
+      ],
+      "windows": 13134,
+      "accurate": 9133,
+      "inaccurate": 4001
+    },
+    "test": {
+      "subjects": [
+        "S11",
+        "S2",
+        "S5"
+      ],
+      "windows": 13269,
+      "accurate": 7175,
+      "inaccurate": 6094
+    }
+  },
+  "fold_5": {
+    "train": {
+      "subjects": [
+        "S11",
+        "S12",
+        "S14",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S8"
+      ],
+      "windows": 37297,
+      "accurate": 20897,
+      "inaccurate": 16400
+    },
+    "validation": {
+      "subjects": [
+        "S10",
+        "S7",
+        "S9"
+      ],
+      "windows": 14266,
+      "accurate": 9002,
+      "inaccurate": 5264
+    },
+    "test": {
+      "subjects": [
+        "S1",
+        "S13",
+        "S15"
+      ],
+      "windows": 13134,
+      "accurate": 9133,
+      "inaccurate": 4001
+    }
+  }
+}

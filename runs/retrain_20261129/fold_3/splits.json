@@ -1,0 +1,38 @@
+{
+  "train": {
+    "subjects": [
+      "S1",
+      "S10",
+      "S13",
+      "S14",
+      "S15",
+      "S3",
+      "S6",
+      "S7",
+      "S9"
+    ],
+    "windows": 38865,
+    "accurate": 25600,
+    "inaccurate": 13265
+  },
+  "validation": {
+    "subjects": [
+      "S11",
+      "S2",
+      "S5"
+    ],
+    "windows": 13269,
+    "accurate": 7175,
+    "inaccurate": 6094
+  },
+  "test": {
+    "subjects": [
+      "S12",
+      "S4",
+      "S8"
+    ],
+    "windows": 12563,
+    "accurate": 6257,
+    "inaccurate": 6306
+  }
+}

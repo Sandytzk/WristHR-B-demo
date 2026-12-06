@@ -1,0 +1,9 @@
+# Match the saved scikit-learn models and the verified local environment.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.10.9
+Flask==3.1.3
+gunicorn==27.0.1

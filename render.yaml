@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: wristhr-b-demo
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements-cloud.txt
+    startCommand: gunicorn cloud_app:app --bind 0.0.0.0:$PORT --workers 1 --threads 1 --timeout 120 --access-logfile - --error-logfile -
+    healthCheckPath: /healthz
+    envVars:
+      - key: WRISTHR_RUN
+        value: runs/retrain_20261129
+      - key: WRISTHR_EXPORT_DIR
+        value: /tmp/wristhr-exports
+      - key: MPLCONFIGDIR
+        value: /tmp/wristhr-matplotlib
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: PYTHONUNBUFFERED
+        value: "1"
